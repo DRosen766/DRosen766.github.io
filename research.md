@@ -43,7 +43,7 @@ S. Vangaru, D. Rosen et al., "**A Multi-Agent Reinforcement Learning Testbed for
 
 **Small-scale neural simulation of *Caenorhabditis elegans* on Loihi-2 using NeuroML2Loihi** — first author, ACM JETC 2026
 
-- Deployed the full 302-neuron *C. elegans* neural model on Intel Loihi 2 using the [NeuroML2Loihi](https://github.com/DRosen766/NeuroML2Loihi) framework
+- Deployed the full 302-neuron *C. elegans* neural model on Intel Loihi 2 using the [NeuroML2Loihi](https://drosen766.github.io/NeuroML2Loihi/) framework
 - Achieved up to 1,211× lower latency and 44% lower instantaneous power than NEURON running on an NVIDIA Jetson Orin edge GPU
 
 **Energy-Efficient Drone Detection and Recognition using Dynamic Vision Sensing** — fifth author, IEEE TETCI 2026
@@ -67,7 +67,7 @@ S. Vangaru, D. Rosen et al., "**A Multi-Agent Reinforcement Learning Testbed for
 
 ## Projects
 
-### [NeuroML2Loihi](https://github.com/DRosen766/NeuroML2Loihi)
+### [NeuroML2Loihi](https://drosen766.github.io/NeuroML2Loihi/)
 **Technologies**: Python, Lava, Intel Loihi 2, NeuroML
 
 - Framework for deploying standards-based **NeuroML** neural models onto **Intel Loihi 2**
